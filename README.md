@@ -7,7 +7,7 @@ cart management, order placement, and multiple payment gateways — with a built
 
 ### Node.js + Express REST API
 
-A RESTful API server powered by Node.js, Express, MongoDB, JWT authentication, Cloudinary image hosting, and dual payment gateway support (Stripe & Razorpay).
+A RESTful API server built with by Node.js, Express, MongoDB, JWT authentication, Cloudinary image hosting, and dual payment gateway support (Stripe & Razorpay).
 
 ### Features
 
