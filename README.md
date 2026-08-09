@@ -1,6 +1,6 @@
 # Trendcart — Full Stack E-Commerce Application
 
-**Trendcart** A complete full-stack e-commerce application built with a **Node.js/Express** backend and a **React**, **Vite** frontend. Supports product browsing, 
+**Trendcart** is a complete full-stack e-commerce application built with a **Node.js/Express** backend and a **React**, **Vite** frontend. Supports product browsing, 
 cart management, order placement, and multiple payment gateways — with a built-in admin panel for store management.
 
 ---
